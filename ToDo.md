@@ -1,4 +1,4 @@
-_Note: This page may not be as up-to-date as the TODO file [here](https://github.com/Berkmann18/EssenceJS/TODO.md).
+_Note: This page may not be as up-to-date as the TODO file [here](https://github.com/Berkmann18/EssenceJS/TODO.md)._
 # To do:
 -   Looking for a more efficient way to add CSS styles for each "DOM adders" (e.g: simpleTable, DB)
 
