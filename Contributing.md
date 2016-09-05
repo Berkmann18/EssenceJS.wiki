@@ -26,6 +26,7 @@ if (...) {
 e.g:
 ```JS
 return myFunction(x, y) + (z % y);
+```
 
 # Making a new module
 A new module must start with at least something like this:
