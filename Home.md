@@ -13,4 +13,4 @@ Welcome to the EssenceJS wiki!
 * Documentation
 * [ToDo](https://github.com/Berkmann18/EssenceJS/wiki/ToDo)
 * [Contributing](https://github.com/Berkmann18/EssenceJS/wiki/Contributing)
-* Where is EssenceJS used
+* [Where is EssenceJS used](https://github.com/Berkmann18/EssenceJS/wiki/Where-is-EssenceJS-used)
