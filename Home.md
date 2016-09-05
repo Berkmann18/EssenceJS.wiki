@@ -9,8 +9,8 @@ Welcome to the EssenceJS wiki!
 * 
 
 # More
-* About EssenceJS
+* [About EssenceJS](https://github.com/Berkmann18/EssenceJS/wiki/About-EssenceJS)
 * Documentation
-* ToDo
-* Contributing
+* [ToDo](https://github.com/Berkmann18/EssenceJS/wiki/ToDo)
+* [Contributing](https://github.com/Berkmann18/EssenceJS/wiki/Contributing)
 * Where is EssenceJS used
