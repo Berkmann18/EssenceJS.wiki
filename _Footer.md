@@ -1,1 +1,1 @@
-[EssenceJS](https://github.com/Berkmann18/EssenceJS) [Read me](https://github.com/Berkmann18/EssenceJS/README.md) [To do](https://github.com/Berkmann18/EssenceJS/TODO.md) [Documentation](https://github.com/Berkmann18/EssenceJS/docs)
+[EssenceJS](https://github.com/Berkmann18/EssenceJS) [Read me](https://github.com/Berkmann18/EssenceJS/blob/master/README.md) [To do](https://github.com/Berkmann18/EssenceJS/TODO.md) [Documentation](https://github.com/Berkmann18/EssenceJS/docs)
