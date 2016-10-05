@@ -4,7 +4,7 @@ Welcome to the EssenceJS wiki!
 ## Offline usage
 To use EssenceJS locally (with all the required modules installed), you need to have at least the following structure in your code:
 
-### A. Using HTML and JS in one single file
+#### A. Using HTML and JS in one single file
 ```html
 <!DOCTYPE html>
 <html>
