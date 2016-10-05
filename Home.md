@@ -61,7 +61,7 @@ function Init (stackLayer) {
 
 ## Online usage
 To use EssenceJS with an internet access and (without downloading anything), you need to have at least the following structure in your code:
-A. Using HTML and JS in one single file
+#### A. Using HTML and JS in one single file
 ```html
 <!DOCTYPE html>
 <html>
@@ -87,7 +87,8 @@ A. Using HTML and JS in one single file
 </html>
 ```
 
-B. Having HTML and JS in seperate files
+#### B. Having HTML and JS in seperate files
+index.html
 ```html
 <!DOCTYPE html>
 <html>
@@ -100,6 +101,7 @@ B. Having HTML and JS in seperate files
 </body>
 </html>
 ```
+yourscript.js
 ```js
 function Init (stackLayer) {
 	if (typeof Essence !== "undefined") {
