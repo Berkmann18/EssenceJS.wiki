@@ -4,7 +4,7 @@ Welcome to the EssenceJS wiki!
 ## Offline usage
 To use EssenceJS locally (with all the required modules installed), you need to have at least the following structure in your code:
 
-A. Using HTML and JS in one single file
+### A. Using HTML and JS in one single file
 ```html
 <!DOCTYPE html>
 <html>
@@ -30,7 +30,8 @@ A. Using HTML and JS in one single file
 </html>
 ```
 
-B. Having HTML and JS in seperate files
+#### B. Having HTML and JS in seperate files
+index.html (the name doesn't matter)
 ```html
 <!DOCTYPE html>
 <html>
@@ -43,6 +44,7 @@ B. Having HTML and JS in seperate files
 </body>
 </html>
 ```
+yourscript.js
 ```js
 function Init (stackLayer) {
 	if (typeof Essence !== "undefined") {
